@@ -1,0 +1,19 @@
+# ── Core (required) ───────────────────────────────────────────────
+streamlit>=1.30.0
+pdfplumber>=0.10.0
+pypdf>=4.0.0
+pymupdf>=1.23.0
+chromadb>=0.4.0
+sentence-transformers>=2.7.0
+
+# ── Optional: OCR for scanned / image-only PDFs ───────────────────
+# Uncomment and install Tesseract on your OS before using:
+#   macOS:   brew install tesseract
+#   Ubuntu:  sudo apt install tesseract-ocr
+#   Windows: https://github.com/UB-Mannheim/tesseract/wiki
+# pytesseract>=0.3.10
+# pdf2image>=1.17.0
+
+# ── Optional: Ollama embedding provider ───────────────────────────
+# No extra pip package needed — install Ollama from https://ollama.com
+# then run: ollama pull nomic-embed-text

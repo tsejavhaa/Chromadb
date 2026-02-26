@@ -1,0 +1,19 @@
+[server]
+maxUploadSize = 500
+enableXsrfProtection = false
+
+[runner]
+fastReruns = false
+
+[browser]
+gatherUsageStats = false
+```
+
+`maxUploadSize` is in megabytes — set it to whatever makes sense for your use case (500 MB is a safe generous value for most PDFs).
+
+`gatherUsageStats = false` just stops Streamlit from phoning home with anonymous telemetry — not critical but good practice for a local tool.
+
+**Bottom line:** Delete it and the app still runs, but the first time someone uploads a PDF over 200 MB it will silently fail. Worth keeping as a one-time setup file. You should also mention it in the README under Installation — add a note like:
+```
+The .streamlit/config.toml raises the upload limit to 500 MB.
+Do not delete it if you plan to work with large PDFs.
